@@ -1,0 +1,47 @@
+time="2026-12-08T16:27:27+09:00" level=info msg="ts/hello status=200 bytes=36 type=application/json encoding=undefined body={\"message\":\"Hello from TypeScript!\"}" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/hello status=200 bytes=29 type=application/json encoding=undefined body={\"message\":\"Hello from Go!\"}\n" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="ts/json status=200 bytes=74050 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/json status=200 bytes=74051 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="ts/json?n=14 status=200 bytes=978 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/json?n=14 status=200 bytes=979 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="ts/json?n=135 status=200 bytes=9706 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/json?n=135 status=200 bytes=9707 type=application/json encoding=undefined body={\"items\":[{\"id\":0,\"name\":\"item-0\",\"price\":0,\"tags\":[\"next\",\"bench\",\"tag-0\"]},{\"id\":1,\"name\":\"item-1\",\"price\":1.5,\"tags\":" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="ts/cpu status=200 bytes=33 type=application/json encoding=undefined body={\"limit\":2000000,\"primes\":148933}" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/cpu status=200 bytes=34 type=application/json encoding=undefined body={\"limit\":2000000,\"primes\":148933}\n" source=console
+time="2026-12-08T16:27:27+09:00" level=info msg="go/info status=200 bytes=30 type=application/json encoding=undefined body={\"gomaxprocs\":18,\"numcpu\":18}\n" source=console
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 11      23.831963/s
+    checks_succeeded...: 100.00% 11 out of 11
+    checks_failed......: 0.00%   0 out of 11
+
+    ✓ ts/hello is 200
+    ✓ go/hello is 200
+    ✓ ts/json is 200
+    ✓ go/json is 200
+    ✓ ts/json?n=14 is 200
+    ✓ go/json?n=14 is 200
+    ✓ ts/json?n=135 is 200
+    ✓ go/json?n=135 is 200
+    ✓ ts/cpu is 200
+    ✓ go/cpu is 200
+    ✓ go/info is 200
+
+    HTTP
+    http_req_duration..............: avg=41.41ms  min=761µs    med=2.65ms   max=413.02ms p(90)=15.86ms  p(95)=214.44ms
+      { expected_response:true }...: avg=41.41ms  min=761µs    med=2.65ms   max=413.02ms p(90)=15.86ms  p(95)=214.44ms
+    http_req_failed................: 0.00%  0 out of 11
+    http_reqs......................: 11     23.831963/s
+
+    EXECUTION
+    iteration_duration.............: avg=461.39ms min=461.39ms med=461.39ms max=461.39ms p(90)=461.39ms p(95)=461.39ms
+    iterations.....................: 1      2.166542/s
+
+    NETWORK
+    data_received..................: 172 kB 373 kB/s
+    data_sent......................: 913 B  2.0 kB/s
+
+
+

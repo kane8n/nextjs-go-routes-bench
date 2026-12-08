@@ -1,0 +1,6 @@
+node_modules
+.next
+next-env.d.ts
+bench/bin
+bench/results/*.rss.txt
+bench/results/*.server.log
